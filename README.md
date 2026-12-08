@@ -47,8 +47,8 @@ moox/
 │   ├── backend/               # Cargo.toml, .env.example, optional herd.yml
 │   ├── frontend/              # package.json, .env.example, optional herd.yml
 │   └── admin/                 # package.json, .env.example, optional herd.yml
-├── crates/
-└── packages/
+├── crates/                    # Laravel Rust crates for moox
+└── packages/                  # NPM packages for moox
 ```
 
 JavaScript packages/apps should define `build`, `typecheck`, `lint`, and
