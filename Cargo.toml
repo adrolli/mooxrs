@@ -1,0 +1,17 @@
+# Virtual workspace for the planned moox Rust backend and bundle crates.
+# Member directories must contain Cargo.toml files before Cargo commands work.
+[workspace]
+resolver = "3"
+members = [
+    "apps/backend",
+    "crates/*/*",
+]
+default-members = ["apps/backend"]
+
+# Members opt in with `edition.workspace = true` in their [package] section.
+[workspace.package]
+edition = "2024"
+
+# Add shared dependencies here once their versions and features are selected.
+# Members opt in with `<dependency>.workspace = true`.
+[workspace.dependencies]
